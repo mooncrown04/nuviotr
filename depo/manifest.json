@@ -41,7 +41,25 @@
       "formats": ["mp4", "mkv", "hls", "m3u8"],
       "logo": "",
       "contentLanguage": ["tr"]
-      }
-	  
+      },
+	      {
+      "id": "diziyou",
+      "name": "DiziYou",
+      "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+      "version": "1.0.39",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "diziyou.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    }
       ]
       }
